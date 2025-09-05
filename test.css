@@ -1,0 +1,16 @@
+.fixed-banner {
+    position: fixed; /* Makes the element fixed relative to the viewport */
+    top: 0;          /* Positions the banner at the very top */
+    left: 0;         /* Positions the banner at the very left */
+    width: 100%;     /* Makes the banner span the full width of the viewport */
+    background-color: #333; /* Example background color */
+    color: #fff;     /* Example text color */
+    padding: 15px;   /* Add some padding for visual appeal */
+    text-align: center; /* Center the text within the banner */
+    z-index: 1000;   /* Ensures the banner stays on top of other content */
+}
+
+/* Add padding to the body to prevent content from being hidden behind the fixed banner */
+body {
+    padding-top: 130px; /* Adjust this value to match the height of your banner */
+}
